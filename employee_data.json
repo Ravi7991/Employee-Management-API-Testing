@@ -1,0 +1,12 @@
+[
+  {
+    "name": "Alice Johnson",
+    "age": 30,
+    "department": "HR"
+  },
+  {
+    "name": "Bob Williams",
+    "age": 27,
+    "department": "Finance"
+  }
+]
